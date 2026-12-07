@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="144" viewBox="0 0 880 144" fill="none" role="img" aria-label="Hey, I'm Prem">
+<title>Hey, I'm Prem</title>
+<style>text{font-family:'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace}</style>
+<rect x="0.5" y="0.5" width="879" height="143" rx="14" fill="#121218" stroke="#24242c"/>
+<defs>
+  <radialGradient id="fade" cx="0.72" cy="0.5" r="0.75"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="m"><rect width="880" height="144" fill="url(#fade)"/></mask>
+  <clipPath id="c"><rect x="1" y="1" width="878" height="142" rx="13"/></clipPath>
+  <radialGradient id="glow" cx="0.85" cy="0.15" r="0.6"><stop offset="0" stop-color="#f0894f" stop-opacity="0.16"/><stop offset="1" stop-color="#f0894f" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="880" height="144" fill="url(#glow)"/>
+  <path d="M24 0V144M48 0V144M72 0V144M96 0V144M120 0V144M144 0V144M168 0V144M192 0V144M216 0V144M240 0V144M264 0V144M288 0V144M312 0V144M336 0V144M360 0V144M384 0V144M408 0V144M432 0V144M456 0V144M480 0V144M504 0V144M528 0V144M552 0V144M576 0V144M600 0V144M624 0V144M648 0V144M672 0V144M696 0V144M720 0V144M744 0V144M768 0V144M792 0V144M816 0V144M840 0V144M864 0V144M0 24H880M0 48H880M0 72H880M0 96H880M0 120H880" stroke="#1c1c24" stroke-width="1" mask="url(#m)"/>
+</g>
+<text x="44" y="54" font-size="12" font-weight="700" fill="#f0894f" letter-spacing="2">SALESFORCE DEVELOPER &amp; ADMIN</text>
+<text x="42" y="102" font-size="44" font-weight="800" fill="#ededf2" letter-spacing="-1">Hey, I&#39;m Prem</text>
+</svg>

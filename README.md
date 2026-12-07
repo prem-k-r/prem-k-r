@@ -1,88 +1,29 @@
-## 👋 [Hi, I'm Prem](https://prem-k-r.github.io/)
+<p>
+<a href="https://prem-k-r.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Hey, I'm Prem. Salesforce Developer &amp; Admin." width="100%"></picture></a>
+<a href="https://prem-k-r.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-website-dark.svg"><img src="assets/badge-website-light.svg" alt="Website: prem-k-r.github.io"></picture></a>
+<a href="mailto:prem12321kumar@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-email-dark.svg"><img src="assets/badge-email-light.svg" alt="Email"></picture></a>
+<a href="https://linkedin.com/in/prem12321kumar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-linkedin-dark.svg"><img src="assets/badge-linkedin-light.svg" alt="LinkedIn"></picture></a>
+<a href="https://t.me/prem12321kumar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-telegram-dark.svg"><img src="assets/badge-telegram-light.svg" alt="Telegram"></picture></a>
+<a href="https://www.salesforce.com/trailblazer/premkr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-trailhead-dark.svg"><img src="assets/badge-trailhead-light.svg" alt="Trailhead"></picture></a>
+</p>
 
-A Salesforce Developer and Administrator by profession. Beyond my standard work, I love weaving code to craft beautiful and functional things.
+A Salesforce Developer and Administrator by profession. Beyond my standard work, I love weaving code to craft beautiful and functional tools.
 
-## 🔗 Connect with Me
+## Stats
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="100" height="100">
-        <a href="mailto:prem12321kumar@gmail.com">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" width="48"
-            height="48" alt="Gmail" />
-        </a>
-      </td>
-      <td align="center" width="100" height="100">
-        <a href="https://linkedin.com/in/prem12321kumar">
-          <img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" />
-        </a>
-      </td>
-      <td align="center" width="100" height="100">
-        <a href="https://t.me/prem12321kumar">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" width="48" height="48"
-            alt="Telegram" />
-        </a>
-      </td>
-      <td align="center" width="100" height="100">
-        <a href="https://www.salesforce.com/trailblazer/premkr">
-          <img
-            src="https://res.cloudinary.com/trailhead/image/upload/public-trailhead/assets/images/trailhead-logo-white-outline.png"
-            width="48" height="48" alt="Trailhead" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" alt="Prem's GitHub stats" width="100%"></picture>
 
-<br>
+## Skills
 
-## 🚀 Below are some of the technology stacks that I enjoy working with
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" alt="Skills. Platforms: Salesforce, LWC, GitHub, Git, VS Code. Languages: Apex, JavaScript, Python, Java, C, HTML, CSS, SQL, Markdown, SVG." width="100%"></picture>
 
-<br>
+## Notable Projects
 
-<div align="center">
-  <table>
-    <tr>
-      <th colspan="6">🖥️ Tools & Platforms</th>
-    </tr>
-    <tr>
-      <td align="center" width="100"> <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48"
-          alt="VS Code" /> <br>VS Code</td>
-      <td align="center" width="100"> <img src="https://skillicons.dev/icons?i=github" width="48" height="48"
-          alt="GitHub" /> <br>GitHub</td>
-      <td align="center" width="100"> <img src="https://skillicons.dev/icons?i=git" width="48" height="48"
-          alt="Git" /> <br>Git</td>
-<!--       <td align="center" width="100"> <img src="https://skillicons.dev/icons?i=svg" width="48" height="48"
-          alt="SVG" /> <br>SVG</td> -->
-      <td align="center" width="100" height="106"> <img src="https://www.salesforce.com/content/dam/sfdc-docs/www/logos/logo-salesforce.svg" height="40"
-          alt="Salesforce" /> <br>Salesforce</td>
-    </tr>
-  </table>
-</div>
-
-<br>
-
-<div align="center">
-  <table>
-    <tr>
-      <th colspan="7">🌐 Languages</th>
-    </tr>
-    <tr>
-      <td align="center" width="100"> <img src="https://skillicons.dev/icons?i=java" width="48" height="48"
-          alt="Java" /> <br>Java </td>
-      <td align="center" width="100"> <img src="https://skillicons.dev/icons?i=python" width="48" height="48"
-          alt="Python" /> <br>Python </td>
-      <td align="center" width="100"> <img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C" />
-        <br>C </td>
-      <td align="center" width="100"> <img src="https://skillicons.dev/icons?i=javascript" width="48" height="48"
-          alt="JavaScript" /> <br>JavaScript </td>
-      <td align="center" width="100"> <img src="https://skillicons.dev/icons?i=html" width="48" height="48"
-          alt="HTML" /> <br>HTML </td>
-      <td align="center" width="100"> <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" />
-        <br>CSS </td>
-      <td align="center" width="100"> <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48"
-          alt="MySQL" /> <br>SQL </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+<a href="https://github.com/prem-k-r/MaterialYouNewTab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-MaterialYouNewTab-dark.svg"><img src="assets/repo-MaterialYouNewTab-light.svg" alt="MaterialYouNewTab" width="49%"></picture></a>
+<a href="https://github.com/prem-k-r/CRXtract"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-CRXtract-dark.svg"><img src="assets/repo-CRXtract-light.svg" alt="CRXtract" width="49%"></picture></a>
+<a href="https://github.com/prem-k-r/Salesforce-Inspector-Reloaded-Plus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-Salesforce-Inspector-Reloaded-Plus-dark.svg"><img src="assets/repo-Salesforce-Inspector-Reloaded-Plus-light.svg" alt="Salesforce-Inspector-Reloaded-Plus" width="49%"></picture></a>
+<a href="https://github.com/prem-k-r/Frostmark"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-Frostmark-dark.svg"><img src="assets/repo-Frostmark-light.svg" alt="Frostmark" width="49%"></picture></a>
+<a href="https://github.com/prem-k-r/multilingual-quotes-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-multilingual-quotes-api-dark.svg"><img src="assets/repo-multilingual-quotes-api-light.svg" alt="multilingual-quotes-api" width="49%"></picture></a>
+<a href="https://github.com/prem-k-r/MYNT-Themes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-MYNT-Themes-dark.svg"><img src="assets/repo-MYNT-Themes-light.svg" alt="MYNT-Themes" width="49%"></picture></a>
+</p>
