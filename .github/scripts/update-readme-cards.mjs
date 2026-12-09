@@ -5,13 +5,14 @@ const USERNAME = 'prem-k-r';
 const TOKEN = process.env.GITHUB_TOKEN || '';
 const ASSETS_DIR = join(process.cwd(), 'assets');
 const TRAILHEAD_B64 = readFileSync(join(process.cwd(), '.github', 'scripts', 'trailhead-b64.txt'), 'utf8').trim();
+const REPO_ICONS = JSON.parse(readFileSync(join(process.cwd(), '.github', 'scripts', 'repo-icons.json'), 'utf8'));
 
 const FONT_STACK = "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace";
 
 const THEMES = {
   dark: {
     bg: '#121218',
-    border: '#24242c',
+    border: '#343442',
     divider: '#1c1c24',
     pillBg: '#1f1f27',
     pillOpacity: '0.55',
@@ -359,14 +360,19 @@ function renderRepoCard(repo, item, themeName) {
   const descLines = wrapText(repo.description || 'Open-source project on GitHub.', 84, 2);
   const langName = item.language || repo.language || 'Markdown';
   const langColor = item.languageColor || repo.languageColor || '#8b949e';
+  const customIcon = REPO_ICONS[repo.name];
+  const iconEl = customIcon
+    ? `<image href="${customIcon}" x="28" y="41" width="20" height="20" preserveAspectRatio="xMidYMid meet"/>`
+    : `<path transform="translate(28 44) scale(1)" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.25.25 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z" fill="${t.muted}"/>`;
+  const titleX = customIcon ? 56 : 52;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="880" height="118" viewBox="0 0 880 118" fill="none" role="img" aria-label="${USERNAME}/${esc(repo.name)}">
 <title>${USERNAME}/${esc(repo.name)}</title>
 <style>text{font-family:${FONT_STACK}}</style>
 <rect x="0.5" y="0.5" width="879" height="117" rx="14" fill="${t.bg}" stroke="${t.border}"/>
 <text x="28" y="32" font-size="11" font-weight="700" fill="${t.accent}" letter-spacing="1.2">${esc(item.label.toUpperCase())}</text>
-<path transform="translate(28 44) scale(1)" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.25.25 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z" fill="${t.muted}"/>
-<text x="52" y="58" font-size="18" font-weight="800" fill="${t.text}">${esc(title)}</text>
+${iconEl}
+<text x="${titleX}" y="58" font-size="18" font-weight="800" fill="${t.text}">${esc(title)}</text>
 ${descLines[0] ? `<text x="28" y="82" font-size="12.5" font-weight="400" fill="${t.muted}">${esc(descLines[0])}</text>` : ''}
 ${descLines[1] ? `<text x="28" y="100" font-size="12.5" font-weight="400" fill="${t.muted}">${esc(descLines[1])}</text>` : ''}
 <line x1="708" y1="22" x2="708" y2="96" stroke="${t.divider}"/>
