@@ -356,27 +356,26 @@ ${iconEl}
 function renderRepoCard(repo, item, themeName) {
   const t = THEMES[themeName];
   const title = repo.name;
-  const descLines = wrapText(repo.description || 'Open-source project on GitHub.', 105, 2);
+  const descLines = wrapText(repo.description || 'Open-source project on GitHub.', 84, 2);
   const langName = item.language || repo.language || 'Markdown';
   const langColor = item.languageColor || repo.languageColor || '#8b949e';
-  const starX = 44 + langName.length * 7.5 + 24;
-  const forkX = starX + String(repo.stars).length * 7.5 + 30;
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="880" height="156" viewBox="0 0 880 156" fill="none" role="img" aria-label="${USERNAME}/${esc(repo.name)}">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="880" height="118" viewBox="0 0 880 118" fill="none" role="img" aria-label="${USERNAME}/${esc(repo.name)}">
 <title>${USERNAME}/${esc(repo.name)}</title>
 <style>text{font-family:${FONT_STACK}}</style>
-<rect x="0.5" y="0.5" width="879" height="155" rx="14" fill="${t.bg}" stroke="${t.border}"/>
-<text x="28" y="34" font-size="11" font-weight="700" fill="${t.accent}" letter-spacing="1.2">${esc(item.label.toUpperCase())}</text>
-<path transform="translate(28 47) scale(1)" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.25.25 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z" fill="${t.muted}"/>
-<text x="52" y="61" font-size="18" font-weight="800" fill="${t.text}">${esc(title)}</text>
-${descLines[0] ? `<text x="28" y="88" font-size="12.5" font-weight="400" fill="${t.muted}">${esc(descLines[0])}</text>` : ''}
-${descLines[1] ? `<text x="28" y="108" font-size="12.5" font-weight="400" fill="${t.muted}">${esc(descLines[1])}</text>` : ''}
-<circle cx="33" cy="132" r="5" fill="${langColor}"/>
-<text x="44" y="136" font-size="12" font-weight="400" fill="${t.text}">${esc(langName)}</text>
-<path transform="translate(${starX} 124) scale(0.875)" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z" fill="${t.muted}"/>
-<text x="${starX + 19}" y="136" font-size="12" font-weight="400" fill="${t.text}">${repo.stars}</text>
-<path transform="translate(${forkX} 124) scale(0.875)" d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z" fill="${t.muted}"/>
-<text x="${forkX + 19}" y="136" font-size="12" font-weight="400" fill="${t.text}">${repo.forks}</text>
+<rect x="0.5" y="0.5" width="879" height="117" rx="14" fill="${t.bg}" stroke="${t.border}"/>
+<text x="28" y="32" font-size="11" font-weight="700" fill="${t.accent}" letter-spacing="1.2">${esc(item.label.toUpperCase())}</text>
+<path transform="translate(28 44) scale(1)" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.25.25 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z" fill="${t.muted}"/>
+<text x="52" y="58" font-size="18" font-weight="800" fill="${t.text}">${esc(title)}</text>
+${descLines[0] ? `<text x="28" y="82" font-size="12.5" font-weight="400" fill="${t.muted}">${esc(descLines[0])}</text>` : ''}
+${descLines[1] ? `<text x="28" y="100" font-size="12.5" font-weight="400" fill="${t.muted}">${esc(descLines[1])}</text>` : ''}
+<line x1="708" y1="22" x2="708" y2="96" stroke="${t.divider}"/>
+<circle cx="737" cy="36" r="5" fill="${langColor}"/>
+<text x="750" y="40" font-size="12" font-weight="400" fill="${t.text}">${esc(langName)}</text>
+<path transform="translate(730 52) scale(0.875)" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z" fill="${t.muted}"/>
+<text x="750" y="64" font-size="12" font-weight="400" fill="${t.text}">${repo.stars}</text>
+<path transform="translate(730 76) scale(0.875)" d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z" fill="${t.muted}"/>
+<text x="750" y="88" font-size="12" font-weight="400" fill="${t.text}">${repo.forks}</text>
 </svg>
 `;
 }
