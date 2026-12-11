@@ -411,6 +411,7 @@
 <rect x="839.20" y="345.20" width="12.6" height="12.6" rx="2.5" fill="#853c1b"><title>7 on 2026-12-08</title></rect>
 <rect x="839.20" y="360.80" width="12.6" height="12.6" rx="2.5" fill="#853c1b"><title>7 on 2026-12-09</title></rect>
 <rect x="839.20" y="376.40" width="12.6" height="12.6" rx="2.5" fill="#bd582b"><title>9 on 2026-12-10</title></rect>
+<rect x="839.20" y="392.00" width="12.6" height="12.6" rx="2.5" fill="#1b1b24"><title>0 on 2026-12-11</title></rect>
 <text x="750" y="439.23" font-size="10" font-weight="400" fill="#9b9aa6" text-anchor="end">less</text>
 <rect x="758" y="430.23" width="10" height="10" rx="2" fill="#1b1b24"/><rect x="771" y="430.23" width="10" height="10" rx="2" fill="#4d2310"/><rect x="784" y="430.23" width="10" height="10" rx="2" fill="#853c1b"/><rect x="797" y="430.23" width="10" height="10" rx="2" fill="#bd582b"/><rect x="810" y="430.23" width="10" height="10" rx="2" fill="#f0894f"/>
 <text x="828" y="439.23" font-size="10" font-weight="400" fill="#9b9aa6">more</text>
