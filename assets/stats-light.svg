@@ -7,12 +7,12 @@
 <text x="852" y="44" font-size="11" font-weight="700" fill="#c85e24" text-anchor="end" letter-spacing="1">since 2020</text>
 <line x1="28" y1="60" x2="852" y2="60" stroke="#ececf0"/>
 <text x="28" y="84" font-size="11" font-weight="700" fill="#5e5b66" letter-spacing="1.2">TOTAL STARS</text>
-<text x="28" y="146" font-size="52" font-weight="800" fill="#c85e24" letter-spacing="-1.5">859</text>
+<text x="28" y="146" font-size="52" font-weight="800" fill="#c85e24" letter-spacing="-1.5">860</text>
 <text x="28" y="170" font-size="12" font-weight="400" fill="#5e5b66">earned across GitHub</text>
 <text x="324" y="84" font-size="11" font-weight="700" fill="#5e5b66" letter-spacing="1.2">CURRENT STREAK</text>
-<text x="322" y="146" font-size="52" font-weight="800" fill="#c85e24" letter-spacing="-1.5">11</text>
-<text x="390" y="146" font-size="14" font-weight="500" fill="#5e5b66">days</text>
-<text x="324" y="170" font-size="12" font-weight="400" fill="#5e5b66">since Nov 30</text>
+<text x="322" y="146" font-size="52" font-weight="800" fill="#c85e24" letter-spacing="-1.5">0</text>
+<text x="358" y="146" font-size="14" font-weight="500" fill="#5e5b66">days</text>
+<text x="324" y="170" font-size="12" font-weight="400" fill="#5e5b66">active</text>
 <text x="324" y="202" font-size="10" font-weight="700" fill="#5e5b66" letter-spacing="1">LONGEST</text>
 <text x="324" y="222" font-size="14" font-weight="700" fill="#17161a">14 days</text>
 <text x="429" y="202" font-size="10" font-weight="700" fill="#5e5b66" letter-spacing="1">CONTRIBUTIONS</text>
@@ -412,6 +412,7 @@
 <rect x="839.20" y="360.80" width="12.6" height="12.6" rx="2.5" fill="#f7b28b"><title>7 on 2026-12-09</title></rect>
 <rect x="839.20" y="376.40" width="12.6" height="12.6" rx="2.5" fill="#f0894f"><title>9 on 2026-12-10</title></rect>
 <rect x="839.20" y="392.00" width="12.6" height="12.6" rx="2.5" fill="#efeff3"><title>0 on 2026-12-11</title></rect>
+<rect x="839.20" y="407.60" width="12.6" height="12.6" rx="2.5" fill="#efeff3"><title>0 on 2026-12-12</title></rect>
 <text x="750" y="439.23" font-size="10" font-weight="400" fill="#5e5b66" text-anchor="end">less</text>
 <rect x="758" y="430.23" width="10" height="10" rx="2" fill="#efeff3"/><rect x="771" y="430.23" width="10" height="10" rx="2" fill="#fbd5be"/><rect x="784" y="430.23" width="10" height="10" rx="2" fill="#f7b28b"/><rect x="797" y="430.23" width="10" height="10" rx="2" fill="#f0894f"/><rect x="810" y="430.23" width="10" height="10" rx="2" fill="#c85e24"/>
 <text x="828" y="439.23" font-size="10" font-weight="400" fill="#5e5b66">more</text>
